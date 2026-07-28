@@ -1,30 +1,35 @@
 #include <stdio.h>
 
-
-
-// Fruit Character Name Program
-int main()
+int main(void)
 {
-    char fruitChar[100];
-
-    printf("Enter Fruit Character Name: ");
-    scanf("%99s", fruitChar);
-
-    if (fruitChar[0] == 'a' || fruitChar[0] == 'A')
+    char alphabet ;
+    printf("Enter your alphabet: ");
+    scanf("%c", &alphabet);
+    //printf("position 0 :%c",alphabet);
+    
+    if (alphabet == 'a' || alphabet == 'A')
     {
-        printf("\nApple");
+        printf("Apple");
     }
-    else if (fruitChar[0] == 'b' || fruitChar[0] == 'B')
+    else if (alphabet == 'b' || alphabet == 'B')
     {
-        printf("\nBanana");
+        printf("Banana");
     }
-    else if (fruitChar[0] == 'c' || fruitChar[0] == 'C')
+    else if (alphabet == 'c' || alphabet == 'C')
     {
-        printf("\nCherry");
+        printf("Cherry");
+    }
+    else if (alphabet == 'd' || alphabet == 'D')
+    {
+        printf("Dates");
+    } 
+    else if (alphabet == 'e' || alphabet == 'E')
+    {
+        printf("Elderberry");
     }
     else
     {
-        printf("\nInvalid Fruit Name");
+        printf("Invalid Statement");
     }
-
+    return 0;
 }
